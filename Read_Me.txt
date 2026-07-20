@@ -104,3 +104,51 @@ Leyenda: [DESARROLLADO] = existe y funciona en una primera version.
 [PENDIENTE] Formulario de contacto conectado a la base de datos.
 [PENDIENTE] Enlaces reales a WhatsApp y redes sociales.
 
+5. ROLES Y ACCESO A MODULOS
+
+ADMINISTRADOR
+- Acceso total a todos los modulos del panel ADM_equilibra.
+- Usuarios, Productos, Inventario, Compras, Ventas, Reservas, Envios,
+  Clientes, Contactos, Reportes y Configuracion.
+
+VENTAS
+- Dashboard.
+- Productos: consulta de productos para registrar ventas.
+- Ventas y detalle de ventas.
+- Reservas.
+- Envios: consulta y seguimiento de pedidos.
+- Clientes, Contactos y Reportes comerciales.
+
+ALMACEN
+- Dashboard.
+- Productos y categorias.
+- Inventario y movimientos de stock.
+- Compras y proveedores.
+- Reservas: consulta para preparar pedidos.
+- Reportes de productos, compras y stock.
+
+REPARTIDOR
+- Dashboard.
+- Envios: consulta de entregas asignadas y actualizacion de estado.
+
+CLIENTE
+- No tiene acceso al panel ADM_equilibra.
+- Acceso al sitio publico.
+- Cuando se desarrolle su modulo: registro, login, productos, carrito,
+  pedidos, pagos, direcciones e historial de pedidos.
+
+MATRIZ RESUMIDA DE PERMISOS
+Modulo          | Administrador | Ventas | Almacen | Repartidor | Cliente
+Dashboard       | Si            | Si     | Si      | Si         | No
+Usuarios        | Si            | No     | No      | No         | No
+Productos       | Si            | Si     | Si      | No         | Solo catalogo publico
+Inventario      | Si            | No     | Si      | No         | No
+Compras         | Si            | No     | Si      | No         | No
+Ventas          | Si            | Si     | No      | No         | Pedido propio pendiente
+Reservas        | Si            | Si     | Si      | No         | Crear reserva pendiente
+Envios          | Si            | Si     | No      | Si         | Seguimiento pendiente
+Clientes        | Si            | Si     | No      | No         | Solo su propio perfil
+Contactos       | Si            | Si     | No      | No         | Crear contacto pendiente
+Reportes        | Si            | Si     | Si      | No         | No
+Configuracion   | Si            | No     | No      | No         | No
+
